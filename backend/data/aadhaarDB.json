@@ -1,0 +1,35 @@
+[
+  {
+    "aadhaarNumber": "123456789123",
+    "fullName": "Yahya Imthiyas S",
+    "district": "Ranchi",
+    "state": "Jharkhand",
+    "age": 20,
+    "mobile": "+918637617441"
+  },
+    {
+      "aadhaarNumber": "457145990503",
+      "fullName": "Bharanidharan",
+      "age": 19,
+      "state": "Jharkhand",
+      "mobile": "+919942587785",
+      "district": "Ranchi"
+    },
+    {
+      "aadhaarNumber": "769358697685",
+      "fullName": "Abishek Mahesh",
+      "age": 22,
+      "state": "Jharkhand",
+      "mobile": "+918270068473",
+      "district": "Dhanbad"
+    },
+    {
+      "aadhaarNumber": "690879604494",
+      "fullName": "Ashok",
+      "age": 30,
+      "state": "Jharkhand",
+      "mobile": "+919345667718",
+      "district": "Jamshedpur"
+    }
+  ]
+  
